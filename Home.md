@@ -9,4 +9,4 @@
 [[(how-to) Windows Compile (with py2exe)|(how-to)-Compile-on-Windows-(using-py2exe)]]
 
 # v2.x
-Coming soon!
+[Feature List?](https://github.com/nuthing/pyARKon/commit/eb655479a045a09191e1d7061d065eb340de0247)
